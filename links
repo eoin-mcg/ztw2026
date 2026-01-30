@@ -1,0 +1,29 @@
+Wikipedia Entry (detailed overview with sources): https://en.wikipedia.org/wiki/Jaguar_Land_Rover_cyberattackCovers the attack timeline, claimed responsibility by "Scattered Lapsus$ Hunters," economic impact (£1.9 billion to UK economy), and production halts.
+BBC News - Heavy Loss After Cyber-Attack (November 2025): https://www.bbc.com/news/articles/ckg1w255gy1oReports on financial losses, production shutdowns lasting over a month, and why it's considered the costliest UK cyber incident.
+Reuters - Economic Cost to UK (October 2025): https://www.reuters.com/sustainability/boards-policy-regulation/jaguar-land-rover-hack-cost-uk-economy-25-billion-report-says-2025-10-22 Independent report estimating £1.9 billion ($2.55 billion) damage, supply chain effects on thousands of organizations.
+Cybersecurity Dive - Q3 Sales Slump (January 2026): https://www.cybersecuritydive.com/news/jaguar-land-rover-q3-sales-slump-cyberattack/808864 Updates on lingering sales impacts and recovery from the 2025 attack.
+TraceSecurity - The Hack Explained: https://www.tracesecurity.com/blog/articles/the-jaguar-land-rover-hack-explainedBreaks down the breach, data theft, and claims by a collective of hacker groups (Scattered Spider, Lapsus$, ShinyHunters).
+Claroty - 5 Security Takeaways: https://claroty.com/blog/5-security-takeaways-from-the-jaguar-land-rover-cyberattackFocuses on lessons for manufacturing/OT security and network segmentation.
+
+
+
+
+Official Asahi Statement - Investigation Results (November 27, 2025): https://www.asahigroup-holdings.com/en/newsroom/detail/20251127-0204.html Direct from the company: confirms ransomware, encryption details, data exposure (up to ~1.9 million records, including 1.5+ million customers), and future security measures.
+BBC News - 1.5 Million Customers' Data Potentially Leaked (November 2025): https://www.bbc.com/news/articles/ce86n44178no Covers the attack's operational disruption (production halts, manual processes), Qilin ransomware claims, and drinks shortages in Japan.
+Reuters - Logistics Restoration Target (November 2025): https://www.reuters.com/world/asia-pacific/personal-details-15-million-asahi-group-customers-may-have-been-leaked-2025-11-27 Updates on recovery timeline (aiming for February 2026 normalization), no ransom paid, and Qilin attribution.
+The Asahi Shimbun - Possible Leak of 1.91 Million Records (November 2025): https://www.asahi.com/ajw/articles/16184778 Japanese perspective on the apology from CEO, data types exposed, and Qilin responsibility.
+Industrial Cyber - Suspension of Operations: https://industrialcyber.co/manufacturing/brewer-asahi-suspends-domestic-operations-after-cyberattack-disrupts-ordering-and-shipping Early reporting on initial disruptions to ordering, shipping, and call centers.
+
+
+
+
+
+NIST SP 800-161 Rev. 1 (Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations): Comprehensive guide on identifying, assessing, and mitigating supply chain risks, including strategy, policies, and risk assessments. https://csrc.nist.gov/pubs/sp/800/161/r1/final (Updated version with enhancements for C-SCRM integration.)
+CISA - Defending Against Software Supply Chain Attacks: Joint CISA/NIST resource with recommendations for customers and vendors using NIST C-SCRM Framework and Secure Software Development Framework (SSDF).https://www.cisa.gov/resources-tools/resources/defending-against-software-supply-chain-attacks
+CISA Zero Trust Maturity Model Version 2.0: Details Zero Trust Architecture (ZTA) pillars, including micro-segmentation, continuous verification, and implementation for reducing zero-day and lateral movement risks.https://www.cisa.gov/zero-trust-maturity-model
+CISA Zero Trust Microsegmentation Guidance (Part One: Introduction and Planning, July 2025): Practical steps for micro-segmentation in ZTA to limit blast radius from exploits. https://www.cisa.gov/sites/default/files/2025-07/ZT-Microsegmentation-Guidance-Part-One_508c.pdf
+
+
+
+Google Threat Intelligence - 2024 Zero-Day Trends (relevant for 2025–2026 outlook): Analysis of enterprise-focused zero-days targeting security/network products. https://cloud.google.com/blog/topics/threat-intelligence/2024-zero-day-trends
+Verizon 2025 Data Breach Investigations Report: Covers zero-day exploits on edge devices/VPNs and supply chain implications. https://www.verizon.com/business/resources/Tea/reports/2025-dbir-data-breach-investigations-report.pdf
